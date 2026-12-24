@@ -12,7 +12,7 @@
   "author": "The Modding Collective",
   "license": "ISC",
   "dependencies": {
-    "kuzzle": "2.34.0",
+    "kuzzle": "2.63.2",
     "kuzzle-plugin-prometheus": "^4.2.0"
   },
   "devDependencies": {
